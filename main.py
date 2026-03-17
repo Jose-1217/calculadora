@@ -1,4 +1,4 @@
-rint("hola, soy la calculadora geometrica ")
+print("hola, soy la calculadora geometrica ")
 
 #menu
 entrada = ""
